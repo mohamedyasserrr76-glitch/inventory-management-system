@@ -86,3 +86,7 @@ Built by four students, each owning a part of the system:
 - **Mohamed Nabil** - `StockManager`
 
 The code is kept in the single file it was written in, with each student's section marked by a comment.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
