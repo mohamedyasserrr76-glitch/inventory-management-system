@@ -2,7 +2,6 @@ using System;
 
 namespace InventoryManagement
 {
-    // Ahmed Elsayed - PRODUCT CLASSES
 
     public abstract class Product
     {
@@ -101,7 +100,6 @@ namespace InventoryManagement
         }
     }
 
-    // Mahmoud Eslam - WAREHOUSE
 
     public class Warehouse
     {
@@ -296,7 +294,6 @@ namespace InventoryManagement
         }
     }
 
-    // Mohamed Yasser - STOCK RECORD
 
     public class StockRecord
     {
@@ -326,7 +323,6 @@ namespace InventoryManagement
         }
     }
 
-    // Mohamed Nabil - STOCK MANAGER
 
     public class StockManager
     {
@@ -442,7 +438,6 @@ namespace InventoryManagement
         }
     }
 
-    // Mohamed Yasser - INVENTORY REPORT
 
     public class InventoryReport
     {
